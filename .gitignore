@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+node_modules
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+dist/
+
+# Logs
+*.log
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private project data
+backend/
+data/
+content/data/
+reservation-leads.json
+reservation-lead-email-outbox.json
+promotions.json
+media.json
+
+# Private assets
+public/media/
+media/
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.avif
+*.heic
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local audit outputs
+audit-output/
+leak-report.txt
